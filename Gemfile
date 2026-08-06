@@ -25,11 +25,11 @@ gem "rack-timeout"
 gem 'jquery-datatables-rails'
 
 group :assets do
-  gem 'sass-rails', "~> 3.2.3"
-  gem 'coffee-rails', "~> 3.2.1"
+  gem 'sass-rails', "~> 6.0.0"
+  gem 'coffee-rails', "~> 5.0.0"
   gem 'uglifier', '>= 1.0.3'
   gem 'twitter-bootstrap-rails'
-  gem 'bootstrap-sass', '~> 1.4.2'
+  gem 'bootstrap-sass', '~> 3.4.1'
 end
 
 gem 'jquery-rails'
